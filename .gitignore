@@ -1,0 +1,12 @@
+!.dev.vars.example
+!.env.example
+.DS_Store
+.dev.vars
+.dev.vars*
+.env*
+.wrangler/
+dist/
+node_modules/
+output/
+private/
+wrangler.production.jsonc

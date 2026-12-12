@@ -1,0 +1,16 @@
+{
+  "name": "Coastillion",
+  "words": 2513,
+  "coastillion": 134,
+  "density": 5.332272184639873,
+  "documents": [
+    "/llms.txt",
+    "/pricing.md",
+    "/models.md",
+    "/llms-full.txt"
+  ],
+  "languages": [
+    "en",
+    "zh"
+  ]
+}
