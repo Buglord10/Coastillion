@@ -83,3 +83,332 @@ Silver Star=1;Blue Fire=1;Wodan Timburcoaster/Wodan=2;Eurosat=3;Arthur=3;Euro-Mi
 Apollo's Chariot=1;Griffon=1;Alpengeist=1;Verbolten=2;Loch Ness Monster=2;Tempesto=3;Pantheon=2;InvadR=3;Big Bad Wolf=4;Curse of DarKastle=6
 ? Name a roller coaster at Phantasialand
 Taron=1;Black Mamba=1;Colorado Adventure=2;Winja's Fear=3;Winja's Force=3;F.L.Y.=2;Raik=4;Maus au Chocolat=4;Crazy Bats=6;Winja's Fear and Force=3
+
+? Name a US state with an amusement park
+Florida=1;California=1;Ohio=1;Pennsylvania=1;Texas=1;New Jersey=2;Virginia=2;Tennessee=2;New York=2;Georgia=2;Missouri=2;North Carolina=2;Illinois=2;Indiana=3;Michigan=3;Minnesota=3;Maryland=4;Massachusetts=3;Connecticut=3;Utah=4;Colorado=3;Kansas=4;Wisconsin=4;Iowa=5;Kentucky=4;South Carolina=4;New Hampshire=5;Maine=5;Nevada=3;Arizona=4;Oklahoma=5;Washington=4;Oregon=5;Louisiana=5;Alabama=5;Idaho=5;Nebraska=6;South Dakota=6;Delaware=6;West Virginia=6;Vermont=6
+? Name a country with a theme park
+United States/USA/America=1;Japan=1;France=1;United Kingdom/UK/England=1;Germany=1;Spain=2;China=2;Netherlands=2;Denmark=2;Sweden=2;Italy=2;Canada=2;Mexico=3;Australia=3;United Arab Emirates/UAE=3;Singapore=3;South Korea=3;Brazil=3;Belgium=3;Poland=3;Malaysia=4;Thailand=4;India=4;Turkey=4;Austria=4;Switzerland=4;Finland=4;Norway=4;Taiwan=4;Hong Kong=3;Russia=5;Saudi Arabia=4;Argentina=5;Chile=5;Czech Republic=5;Portugal=5;Indonesia=6;Philippines=6;New Zealand=5
+? Name a food you find at an amusement park
+Funnel Cake=1;Cotton Candy=1;Corn Dog=1;Popcorn=1;Churros=2;Turkey Leg=2;Caramel Apple=2;Lemonade=2;Elephant Ears=3;Nachos=2;Pretzel=2;Ice Cream=1;Dippin' Dots=3;Pizza=1;French Fries=1;Hot Dog=1;Snow Cone=3;Dole Whip=3;Candy Apple=3;Funnel Cake Fries=5;Fried Oreos=4;Fried Twinkies=5;Kettle Corn=4;Soft Serve=4;Hamburger=2;Chicken Tenders=3;Lemon Shake-Up=5;Roasted Corn=5;Corn on the Cob=4;Frozen Lemonade=4;Soft Pretzel=2;Cheese Curds=5;Baked Potato=6;Gyros=6;Fried Pickles=5;Mini Donuts=4;Funnel Cake Sundae=6;Slushie=3;Root Beer=4
+? Name a carnival midway game
+Ring Toss=1;Balloon Darts=1;Whack-a-Mole=1;Skee-Ball=1;Basketball Hoops=1;Duck Pond=2;Milk Bottles/Milk Bottle Toss=2;Water Gun Race=2;High Striker/Test Your Strength=3;Ladder Climb=4;Goldfish Toss=3;Coin Pusher=4;Claw Machine=2;Dunk Tank=2;Shooting Gallery=2;Darts=3;Horse Race=4;Bottle Ring Toss=4;Balloon Pop=2;Hoops=3;Fishing Game=3;Frog Flinger=5;Squirt Gun=2;Plinko=3;Cork Gun=6;Spill the Milk=5;Beanbag Toss=4;Cup Pyramid=5;Fish Bowl Toss=3;Penny Arcade=5;Ball Toss=2;Rope Ladder=5
+? Name a Disney theme park
+Magic Kingdom=1;Disneyland=1;Epcot=1;Animal Kingdom/Disney's Animal Kingdom=1;Hollywood Studios/Disney's Hollywood Studios=1;California Adventure/Disney California Adventure=2;Tokyo Disneyland=2;Tokyo DisneySea=2;Disneyland Paris=2;Walt Disney Studios Park/Walt Disney Studios=3;Hong Kong Disneyland=2;Shanghai Disneyland=2;Disney Adventure World=4
+? Name a Disney theme park attraction that is not a roller coaster
+It's a Small World/Small World=1;Haunted Mansion=1;Pirates of the Caribbean=1;Jungle Cruise=1;Peter Pan's Flight=2;Dumbo the Flying Elephant/Dumbo=2;Mad Tea Party/Teacups=3;Soarin'/Soarin/Soarin Around the World=2;Tower of Terror/Twilight Zone Tower of Terror=2;Star Tours=2;Splash Mountain=1;Buzz Lightyear Astro Blasters/Buzz Lightyear=3;Mickey's PhilharMagic=4;Spaceship Earth=3;Frozen Ever After=3;Na'vi River Journey=4;Avatar Flight of Passage/Flight of Passage=3;Smugglers Run/Millennium Falcon Smugglers Run=3;Rise of the Resistance=2;Toy Story Mania=3;Winnie the Pooh/Many Adventures of Winnie the Pooh=4;Test Track=3;Living with the Land=5;Kilimanjaro Safaris=3;Under the Sea Journey of the Little Mermaid=4;Carousel of Progress=4;Country Bear Jamboree=5;Enchanted Tiki Room=4;Mr. Toad's Wild Ride=4;Snow White's Scary Adventures=5;Journey into Imagination=5;Remy's Ratatouille Adventure=5;Radiator Springs Racers=3;Alien Swirling Saucers=5;Haunted Mansion Holiday=6;Disney Jungle Cruise=2
+? Name a famous Ferris wheel
+London Eye=1;Singapore Flyer=2;High Roller=2;Ain Dubai=3;Wiener Riesenrad/Vienna Giant Ferris Wheel=3;Texas Star=4;Capital Wheel=4;Wonder Wheel=3;Centennial Wheel=4;Cosmo Clock 21=4;Tianjin Eye=4;SkyView Atlanta=5;Orlando Eye/The Orlando Eye=4;Seattle Great Wheel/Great Wheel=3;Niagara SkyWheel=5;Giant Wheel=3;Pacific Wheel=3;Roue de Paris=4;Bluewaters Wheel=6;Wheel of Brisbane=6;Navy Pier Ferris Wheel=3;Ferris Wheel=1;Dubai Eye=3;Big Wheel=5;Southern Star=6
+? Name a water park
+Schlitterbahn=1;Wet 'n Wild=1;Blizzard Beach=2;Typhoon Lagoon=2;Volcano Bay=2;Aquatica=2;Noah's Ark=3;Great Wolf Lodge=2;Six Flags Hurricane Harbor/Hurricane Harbor=2;Wild Rivers=3;Splish Splash=3;Water Country USA=3;Raging Waters=3;Sunsplash=5;Cowabunga Bay=5;Soak City=4;Wet'n'Wild Las Vegas=4;Chimelong Water Park=5;Tropical Islands=5;Dreamworks Water Park=4;Camelbeach=4;Kalahari Resorts=3;Wild Wadi=4;Siam Park=4;Aqualandia=6;Aquaventure=3;Atlantis Aquaventure=3;Big Kahuna's=6;Splash Kingdom=6;Island H2O=5;Zoombezi Bay=4;Adventure Island=4
+? Name a type of water slide
+Body Slide=1;Tube Slide=1;Lazy River=2;Wave Pool=1;Flume=2;Water Coaster=2;Tornado Slide/Tornado=3;Funnel=3;Bowl Slide=3;Speed Slide=2;Family Raft Slide=3;Drop Slide=3;Free Fall=3;Aqua Loop=4;Kiddie Pool=4;Splash Pad=3;FlowRider=3;Rapids=2;Mat Racer=4;Racing Slide=3;Open Slide=4;Enclosed Slide=4;Half Pipe=4;Wave Rider=5;Behemoth Bowl=5;Tunnel Slide=3;Multi-lane Racer=4;Boomerango=5;Sidewinder=6;Tailspin=6
+? Name a closed amusement park
+AstroWorld=1;Geauga Lake=1;Opryland USA=3;Freedomland U.S.A.=3;Boblo Island Amusement Park/Boblo Island=3;Palisades Amusement Park/Palisades Park=3;Euclid Beach Park=4;Astroland=3;Six Flags New Orleans/Jazzland=2;Nara Dreamland=3;Spreepark=4;Wonderland Sydney=4;Lake Dolores=5;Rocky Point Amusement Park=5;Dixie Landin'=5;Sea World Ohio=4;Old Indiana Fun Park=6;Pontchartrain Beach=5;Lincoln Park Massachusetts=5;Playland at the Beach=4;Luna Park Coney Island original=5;Steeplechase Park=3;Dreamland Coney Island=4
+? Name a theme park in France
+Disneyland Paris=1;Parc Asterix=1;Futuroscope=2;Puy du Fou=2;Walibi Rhone-Alpes=3;Walibi Sud-Ouest=3;Walt Disney Studios Park=2;Nigloland=4;Parc Saint Paul=5;Le Pal=3;Vulcania=3;Mer de Sable=4;Bagatelle=4;Parc du Bocasse=5;Terra Botanica=5;France Miniature=4;Planete Sauvage=4;Fraispertuis City=6;Walygator Parc=4;Parc Spirou Provence=4;Aqualand=5;La Mer de Sable=4
+? Name a theme park in Spain
+PortAventura=1;Parque Warner Madrid=1;Terra Mitica=2;Isla Magica=2;Tibidabo=2;Parque de Atracciones de Madrid=2;Siam Park=2;Terra Natura=4;Mundomar=4;Aqualandia=3;Warner Beach=4;Ferrari Land=1;Illa Fantasia=5;Parque Isla Magica=2;Aquopolis=4;Parque de Atracciones de Zaragoza=5;Dinopolis=5;Terra Mítica Benidorm=2;PortAventura Park=1;PortAventura World=1
+? Name a theme park in the United Kingdom
+Alton Towers=1;Thorpe Park=1;Chessington World of Adventures=1;Legoland Windsor=1;Blackpool Pleasure Beach=1;Drayton Manor=2;Flamingo Land=2;Lightwater Valley=3;Oakwood=3;Gulliver's World=3;Paultons Park=3;Peppa Pig World=3;Fantasy Island=4;Adventure Island=3;Dreamland Margate=3;American Adventure=5;Camelot=4;Pleasurewood Hills=4;Diggerland=5;Fantasy Island Skegness=4;Gullivers Land=3;Paultons Family Theme Park=3;Crealy=4;Folly Farm=4;Blackgang Chine=5;Frontierland Morecambe=5;Pleasure Island Cleethorpes=5
+? Name a theme park in Germany
+Europa-Park=1;Phantasialand=1;Heide Park=2;Holiday Park=2;Hansa-Park=3;Movie Park Germany=3;Legoland Deutschland/Legoland Germany=3;Skyline Park=4;Fort Fun Abenteuerland=4;Erlebnispark Tripsdrill/Tripsdrill=4;Ravensburger Spieleland=4;Belantis=4;Taunus Wunderland=5;Freizeit-Land Geiselwind=5;Serengeti Park=4;Playmobil FunPark=4;Familypark=5;Karls Erlebnis-Dorf=5;Wunderland Kalkar=5;Potts Park=6;Steinwasen Park=6;Schloss Thurn=6;Freizeitpark Plohn=5;Rulantica=5
+? Name a theme park in China
+Shanghai Disneyland=1;Universal Beijing Resort/Universal Studios Beijing=1;Chimelong Paradise=2;Chimelong Ocean Kingdom=2;Happy Valley=2;Window of the World=3;Songcheng=3;Fantawild=3;Hong Kong Disneyland=2;Ocean Park Hong Kong/Ocean Park=2;Shanghai Happy Valley=3;Beijing Happy Valley=3;Chengdu Happy Valley=4;Wuhan Happy Valley=4;Shenzhen Happy Valley=3;Splendid China=4;Ocean Kingdom=2;Fantawild Adventure=3;Shanghai Haichang Ocean Park=4;Haichang Ocean Park=4;Wanda City=5;Wanda Movie Park=5;China Dinosaurs Park=5;Changzhou Dinosaur Park=5
+? Name a theme park in Australia
+Dreamworld=1;Warner Bros. Movie World/Movie World=1;Sea World Gold Coast/Sea World=1;Wet 'n' Wild Gold Coast=2;Luna Park Sydney=2;Luna Park Melbourne=3;Adventure World=3;Aussie World=5;Wet 'n' Wild Sydney=3;Paradise Country=5;Wonderland Sydney=4;Magic Mountain Nowra=6;Seaworld Australia=1;Wet'n'Wild Water World=3;Funfields=4;Dreamworld Gold Coast=1;White Water World=2
+? Name a type of roller coaster launch or lift
+Chain Lift=1;Cable Lift=3;Tire-Driven Lift=4;Tire Lift=4;LSM Launch/Linear Synchronous Motor=3;LIM Launch/Linear Induction Motor=3;Hydraulic Launch=2;Pneumatic Launch=4;Flywheel Launch=4;Catapult Launch=3;Drop Launch=5;Gravity=2;Elevator Lift=3;Vertical Lift=3;Spiral Lift=4;Friction Wheel Lift=5;Drop Lift=4;Lift Hill=1;Magnetic Launch=2;Electromagnetic Launch=3;Launch Track=2;Tire Launch=4;Cable Launch=4;Booster Wheel=5
+? Name a roller coaster record category
+Tallest=1;Fastest=1;Longest=1;Steepest=2;Most Inversions=2;Biggest Drop/Tallest Drop=2;Oldest=3;Longest Wooden=4;Fastest Wooden=4;Tallest Wooden=4;Tallest Inversion=5;Longest Lift Hill=5;Most Airtime=5;Fastest Launch=4;Fastest Inverted=5;Tallest Hypercoaster=5;Longest Track=2;Most Coasters in One Park=4;Steepest Drop=2;Highest Loop=4;Fastest Hybrid=5;Longest Ride Time=5;Tallest Dive=5;Longest Inverted=5;Fastest Flying=5;Steepest Wooden=5;Tallest Looping=5;Most Roller Coasters=3
+? Name a skip-the-line system at a theme park
+Lightning Lane=1;Fast Pass/FastPass=1;Genie+/Genie Plus=2;Express Pass=1;Flash Pass=3;Fast Lane=2;Q-Bot=3;Q2=5;Single Rider=2;Virtual Queue=3;Boarding Group=4;Fast Lane Plus=4;Express Pass Unlimited=3;Lightning Lane Multi Pass=3;Lightning Lane Single Pass=3;Disney Genie=2;Express Plus=4;QuickQueue/Quick Queue=4;Quick Pass=4;Fast Track=4;Skip the Line=3;Flash Pass Plus=4
+? Name a roller coaster enthusiast term
+Airtime=1;Credit=2;ERT=2;Exclusive Ride Time=2;Re-ride=2;Ejector Airtime=3;Floater Airtime=3;Headchopper=3;Laterals=4;Rollback=4;Trims=4;Brake Run=3;Coaster Count=3;Enthusiast=2;Pop Airtime=5;Rattle=5;Roughness=4;Pacing=4;Intensity=4;Theming=3;POV=3;First Drop=2;Marathon=4;Coaster Credit=2;Coaster Enthusiast=1;Hangtime=4;Camelback Airtime=5;Zero-G=3;G-Force=2
+? Name a theme park video game
+RollerCoaster Tycoon=1;Planet Coaster=1;Theme Park=2;Theme Park World=3;Parkitect=3;Thrillville=3;Disneyland Adventures=3;Planet Coaster 2=3;RollerCoaster Tycoon World=3;Jurassic World Evolution=3;RollerCoaster Tycoon 2=1;RollerCoaster Tycoon 3=2;NoLimits=4;NoLimits 2=4;Park Beyond=3;Rollercoaster Tycoon Adventures=3;Roller Coaster Tycoon Touch=3
+? Name a movie or TV show set at a theme park or carnival
+Zombieland=1;Jurassic Park=1;Jurassic World=1;Westworld=1;Adventureland=2;Final Destination 3=2;Rollercoaster=3;Big=3;Escape from Tomorrow=4;Carnival of Souls=5;The Funhouse=4;Coney Island=4;Carnival=3;Scooby-Doo=3;Nightmare Alley=4;Freaks=5;Zombieland Double Tap=3;Wonder Wheel=4;Dumbo=3;Water for Elephants=3;Joy Ride=4;Fun Fair=5;Carnival Row=5;American Horror Story Freak Show=4;Funhouse=4
+? Name a theme park or amusement park company
+Disney=1;Universal=1;Six Flags=1;Cedar Fair=1;SeaWorld=2;Merlin Entertainments=2;Herschend=2;Parques Reunidos=3;Compagnie des Alpes=3;Paramount Parks=3;Anheuser-Busch=3;Premier Parks=4;Funtime=5;Palace Entertainment=4;Looping Group=5;Plopsa=4;Fantawild=3;OCT/OCT Parks=4;Chimelong=3;Oriental Land Company=3;Comcast=2;Walt Disney Company=1;Universal Parks and Resorts=1;Busch Entertainment=3;Cedar Fair Entertainment Company=1;Six Flags Entertainment Corporation=1;Tussauds Group=4;Premier Parks Inc=4;Kennywood Entertainment=4;Schlitterbahn Waterparks=3
+? Name an amusement park located inside a city
+Tivoli Gardens=1;Gröna Lund/Gronalund=2;Prater/Wiener Prater=2;Luna Park Sydney=3;Coney Island=1;Pacific Park=2;Navy Pier=3;Linnanmäki/Linnanmaki=2;Tibidabo=3;Bakken/Dyrehavsbakken=3;Liseberg=2;Elitch Gardens=3;Luna Park Melbourne=4;Playland=4;Santa Monica Pier=2;Santa Cruz Beach Boardwalk=3;Kennywood=3;Lakeside Amusement Park=5;La Ronde=3;Idlewild=6;Hanayashiki=4;Hanayashiki Amusement Park=4;Parque de Atracciones de Madrid=3;Tokyo Dome City=3;Dreamland Margate=5;Blackpool Pleasure Beach=2;Prater Vienna=3;Luna Park Coney Island=2;Astroland=4
+? Name a type of roller coaster brake
+Magnetic Brake=1;Friction Brake=2;Fin Brake=3;Skid Brake=3;Trim Brake=3;Block Brake=3;Final Brake=4;MCBR=5;Mid-Course Brake Run=5;Eddy Current Brake=3;Pneumatic Brake=4;Air Brake=4;Magnetic Fin Brake=3;Skid=4;Brake Run=1;Station Brake=4;Emergency Brake=3;Permanent Magnet Brake=5;Magnetic Fin=3;Block Zone=5
+? Name a famous theme park mascot or character
+Mickey Mouse=1;Snoopy=1;Charlie Brown=2;Woody Woodpecker=2;Yogi Bear=3;Bugs Bunny=2;Looney Tunes=3;Scooby-Doo=2;Garfield=3;SpongeBob SquarePants/SpongeBob=2;Shamu=2;Elmo=2;Big Bird=2;Clifford=5;Hello Kitty=3;Winnie the Pooh=2;Goofy=1;Donald Duck=1;Minnie Mouse=1;Pluto=2;Spider-Man=2;Batman=2;Superman=2;Dora the Explorer=4;Peppa Pig=3;Smurfs=4;The Smurfs=4;Curious George=4;Lucy=4;Linus=4;Peanuts=2;Daffy Duck=3;Tweety=4;Sylvester=5;Wile E. Coyote=4;Road Runner=4;Tasmanian Devil=5;Marvin the Martian=5;Wonder Woman=3;Cat in the Hat=4;Grinch=4;Beetlejuice=5;Fred Flintstone=5;Shrek=3;Donkey=4;Lightning McQueen=3;Mater=5;Woody=3;Buzz Lightyear=2;Stitch=2;Chip and Dale=4;Tigger=4;Eeyore=5;Piglet=5;Pikachu=4;Mario=3;Sonic=4;Kermit=4;Cookie Monster=3;Oscar the Grouch=5;Bert and Ernie=4
+? Name a type of ride vehicle
+Log=1;Boat=1;Train=1;Car=1;Bobsled=3;Mine Cart=2;Motorbike/Motorcycle=3;Teacup=3;Raft=2;Sled=4;Spaceship=3;Rocket=3;Helicopter=4;Airplane=3;Gondola=3;Elephant=4;Horse=2;Flying Carpet=4;Magic Carpet=4;Cable Car=3;Monorail=3;Tram=3;Hovercraft=5;Submarine=3;Elevator=3;Doom Buggy=4;Jeep=3;Safari Truck=4;Hot Rod=4;Roller Coaster Car=4;Spinning Cup=4;Swing=2;Cart=2;Wagon=4;Steam Train=3;Rocket Ship=3;Pirate Ship=2;Tank=4;Canoe=4;Mine Train=2;Airship=5;Hot Air Balloon=3;Balloon=3;Horse Carriage=4;Dragon=4
+? Name a roller coaster themed to a movie, TV show, game or comic
+Hagrid's Magical Creatures Motorbike Adventure/Hagrid's=1;Revenge of the Mummy=2;Incredible Hulk Coaster/Hulk=1;Batman The Ride/Batman=1;Superman Escape from Krypton/Superman=1;Wonder Woman Flight of Courage/Wonder Woman=2;The Flash Vertical Velocity/Flash Vertical Velocity=3;Tron Lightcycle Run/Tron=2;Slinky Dog Dash=2;Seven Dwarfs Mine Train=2;Guardians of the Galaxy Cosmic Rewind/Cosmic Rewind=2;Hyperspace Mountain=3;Star Wars Hyperspace Mountain=3;Flight of the Hippogriff=3;Dragon Challenge=3;Harry Potter and the Escape from Gringotts=2;Velocicoaster=1;Jurassic World VelociCoaster=1;Mine-Cart Madness/Donkey Kong Country Mine-Cart Madness=3;Joker=3;Green Lantern=2;Dark Knight Coaster/The Dark Knight=2;Incredicoaster=2;Scooby-Doo Spooky Coaster=3
+? Name a roller coaster at SeaWorld
+Mako=1;Kraken=1;Manta=1;Pipeline The Surf Coaster/Pipeline=2;Ice Breaker=2;Journey to Atlantis=2;Electric Eel=2;Emperor=2;Wave Breaker=3
+? Name a roller coaster at Canada's Wonderland
+Leviathan=1;Behemoth=1;Yukon Striker=2;Wonder Mountain's Guardian=2;Mighty Canadian Minebuster/Minebuster=3;Vortex=3;Dragon Fyre=4;Flight Deck=3;Thunder Run=4;Bat=4;Ghoster Coaster=5;Taxi Jam=5;Backlot Stunt Coaster=4;Wilde Beast=3
+? Name a roller coaster at Kings Dominion
+Intimidator 305=1;Dominator=1;Twisted Timbers=2;Flight of Fear=2;Grizzly=3;Racer 75=3;Anaconda=3;Volcano The Blast Coaster/Volcano=3;Hypersonic XLC=4;Rebel Yell=4;Backlot Stunt Coaster=4;Apple Zapple=6;Shockwave=4;Avalanche=5
+? Name a roller coaster at Six Flags Great America
+Raging Bull=1;Goliath=1;Viper=2;American Eagle=2;Whizzer=3;Demon=3;Batman The Ride/Batman=2;X-Flight=3;Superman Ultimate Flight=3;Maxx Force=3;Little Dipper=5
+? Name a roller coaster at Six Flags Over Georgia
+Goliath=1;Georgia Cyclone=2;Dahlonega Mine Train=3;Batman The Ride/Batman=2;Superman Ultimate Flight=3;Blue Hawk=4;Great American Scream Machine=3;Mind Bender=3;Joker Funhouse Coaster=5
+? Name a roller coaster at Dorney Park
+Steel Force=1;Talon=1;Hydra the Revenge=2;Thunderhawk=2;Possessed=3;Stinger=3;Cedar Creek Cannonball=3;Wild Mouse=4;Laser=4
+? Name a roller coaster at Valleyfair
+Wild Thing=1;Steel Venom=1;Renegade=2;Mad Mouse=3;Corkscrew=2;High Roller=3;Excalibur=4
+? Name a roller coaster at Worlds of Fun
+Mamba=1;Patriot=1;Prowler=2;Spinning Dragons=3;Timber Wolf=2;Zambezi Zinger=4;Boomerang=4;Orient Express=5
+? Name a roller coaster at Efteling
+Baron 1898=1;Python=1;Joris en de Draak=2;Vogel Rok=3;Max & Moritz=4;Bobbaan=3;Pegasus=4
+? Name a roller coaster at Alton Towers
+Nemesis=1;Oblivion=1;The Smiler/Smiler=1;Galactica=2;Rita=3;Wicker Man=2;Th13teen/Thirteen=2;Spinball Whizzer=4;Runaway Mine Train=4;Sonic Spinball=4;Nemesis Sub-Terra=4
+? Name a roller coaster at Thorpe Park
+Stealth=1;Colossus=1;Saw The Ride/Saw=1;Nemesis Inferno=2;Hyperia=1;Flying Fish=5
+? Name a roller coaster at Gardaland
+Raptor=1;Blue Tornado=1;Oblivion The Black Hole=2;Magic Mountain=2;Sequoia Adventure=3;Mammut=5
+? Name a roller coaster at PortAventura
+Shambhala=1;Dragon Khan=1;Furius Baco=2;Stampida=2;Tomahawk=3;Red Force=1;Sesamo Aventura=4;El Diablo Tren de la Mina/El Diablo=3
+
+? Name an amusement park in California
+Disneyland=1;Disney California Adventure=1;Universal Studios Hollywood=1;Knott's Berry Farm=1;Six Flags Magic Mountain=1;SeaWorld San Diego=2;Legoland California=2;Santa Cruz Beach Boardwalk=2;California's Great America=3;Six Flags Discovery Kingdom=3;Pacific Park=3;Belmont Park=4;Raging Waters=4;Castle Amusement Park=5;Gilroy Gardens=4;Boomers=5
+? Name an amusement park in Pennsylvania
+Hersheypark=1;Dorney Park=1;Kennywood=1;Knoebels=2;Sesame Place=2;Idlewild=3;Waldameer=3;Dutch Wonderland=3;Lakemont Park=4;DelGrosso's Amusement Park/DelGrosso's=4;Sandcastle Waterpark/Sandcastle=4;Conneaut Lake Park=5;Williams Grove Amusement Park=5;Camelback=3;Great Wolf Lodge Poconos=4
+? Name an amusement park in Ohio
+Cedar Point=1;Kings Island=1;Cedar Point Shores=3;Kalahari Resorts=3;Coney Island Cincinnati=3;Geauga Lake=3;Sea World Ohio=4;Americana Amusement Park=5;Great Wolf Lodge Sandusky=4;Zoombezi Bay=4
+? Name an amusement park in New York
+Darien Lake=1;The Great Escape/Great Escape=1;Coney Island=1;Luna Park Coney Island=2;Seabreeze=3;Playland Rye/Playland=3;Martin's Fantasy Island=4;Enchanted Forest Water Safari=4;Santa's Workshop=4;Frontier Town=5;Deno's Wonder Wheel Park=3;Roseland Waterpark=5;Fantasy Island=4;Rye Playland=3
+? Name an amusement park in New Jersey
+Six Flags Great Adventure=1;Hurricane Harbor=2;Morey's Piers=2;Casino Pier=3;Jenkinson's Boardwalk/Jenkinson's=3;Mariner's Landing=4;Seaside Heights=3;Playland's Castaway Cove=4;Keansburg Amusement Park=4;Funtown Pier=4;Clementon Park=4;Land of Make Believe=4
+? Name an amusement park in Tennessee
+Dollywood=1;Dollywood's Splash Country/Splash Country=2;WonderWorks=3;Anakeesta=4;Opryland USA=4;Lake Winnepesaukah=6
+? Name an amusement park in Texas
+Six Flags Over Texas=1;Six Flags Fiesta Texas=1;SeaWorld San Antonio=1;Schlitterbahn=1;Hurricane Harbor Arlington=2;Wet 'n' Wild Splashtown=3;Typhoon Texas=3;Morgan's Wonderland=4;Pleasure Pier=3;Moody Gardens=4;Zero Gravity Thrill Amusement Park=4;Galveston Island Historic Pleasure Pier=3
+? Name a theme park in Italy
+Gardaland=1;Mirabilandia=1;Cinecittà World/Cinecitta World=3;Leolandia=3;Rainbow MagicLand/MagicLand=3;Movieland Studios/Movieland=4;Edenlandia=4;Aquafan=4;Fiabilandia=5
+? Name a theme park in the Netherlands or Belgium
+Efteling=1;Walibi Holland=2;Toverland=2;Slagharen=3;Duinrell=3;Plopsaland De Panne=2;Walibi Belgium=3;Bobbejaanland=3;Bellewaerde=3;Dolfinarium=4;Plopsa Coo=4;Avonturenpark Hellendoorn=4;Drievliet=5;Julianatoren=5;Linnaeushof=5
+? Name a theme park in Scandinavia or Finland
+Tivoli Gardens=1;Liseberg=1;Legoland Billund=1;Gröna Lund/Gronalund=2;Linnanmäki/Linnanmaki=2;TusenFryd=3;Kolmården=3;Djurs Sommerland=3;Bakken/Dyrehavsbakken=3;Fårup Sommerland=4;Särkänniemi=4;Skara Sommarland=4;Furuvik=5;BonBon-Land=5;PowerPark=5;Puuhamaa=6;Hunderfossen=5;Kristiansand Dyrepark=5
+? Name a theme park in Canada
+Canada's Wonderland=1;La Ronde=1;Calaway Park=3;Galaxyland=2;PNE Playland/Playland=3;Marineland=3;Centreville Amusement Park/Centreville=4;Santa's Village=5;Clifton Hill=3;Wild Waves=6;Bowmanville Zoo=6
+? Name a theme park in Latin America
+Six Flags Mexico=1;La Feria de Chapultepec/La Feria=2;Xcaret=1;Xel-Há/Xel-Ha=2;Beto Carrero World=2;Hopi Hari=3;Parque de la Costa=3;Fantasilandia=3;Mundo Aventura=4;Parque Jaime Duque=5;Xplor=3;Playcenter=5
+? Name a theme park in Japan
+Tokyo Disneyland=1;Tokyo DisneySea=1;Universal Studios Japan=1;Fuji-Q Highland=1;Nagashima Spa Land=2;Hirakata Park=3;Huis Ten Bosch=3;Sanrio Puroland=3;Tokyo Dome City=3;Yomiuriland=3;Seibuen Amusement Park=4;Space World=4;Parque España/Shima Spain Village=4;Lagunasia=4;Tobu Zoo=5;Hanayashiki=3;Toshimaen=4;Nara Dreamland=4;Nijigen no Mori=5;Kijima Kogen Park=6;Legoland Japan=3;Universal Studios Japan Resort=1;Sanrio Harmonyland=4
+? Name a theme park in South Korea
+Everland=1;Lotte World=1;Seoul Land=3;Gyeongju World=4;E-World=4;Caribbean Bay=3;Ocean World=4;Legoland Korea=3;Lotte World Adventure=1
+? Name a theme park in the United Arab Emirates
+IMG Worlds of Adventure=1;Ferrari World/Ferrari World Abu Dhabi=1;Warner Bros. World Abu Dhabi=2;Yas Waterworld=2;Motiongate Dubai/Motiongate=2;Legoland Dubai=2;Bollywood Parks Dubai=3;Dubai Parks and Resorts=2;Aquaventure=2;Wild Wadi=3;Global Village=3;Dreamland Aqua Park=4;Img Worlds=1;Dubai Garden Glow=5
+? Name a theme park in India
+Wonderla=1;Imagica/Adlabs Imagica=1;Ramoji Film City=2;Kingdom of Dreams=3;Essel World/EsselWorld=2;Water Kingdom=3;Appu Ghar=4;VGP Universal Kingdom=4;Fun N Food Village=5;Veegaland=4;Wonderla Bangalore=1;Wonderla Hyderabad=1
+? Name a roller coaster in the Netherlands
+Baron 1898=1;Python=1;Joris en de Draak=2;Goliath=2;Untamed=2;Lost Gravity=3;Fenix=2;Troy=3;Max & Moritz=4;Bobbaan=3;Vogel Rok=3;Xpress Platform 13=4;Robin Hood=4;Pegasus=4
+? Name a roller coaster in Sweden
+Balder=1;Helix=1;Valkyria=2;Kanonen=3;Lisebergbanan=3;Insane=3;Jetline=3;Kvasten=4;Twister=4;Wildfire=3;Fenomenon=5
+? Name a roller coaster in Denmark
+Dæmonen/Daemonen=1;Rutschebanen=1;Vertigo=2;Piraten=2;Tornado=3;Orkanen=3;Juvelen=5
+? Name a roller coaster in Italy
+Raptor=1;Blue Tornado=1;Oblivion The Black Hole/Oblivion=2;Katun=2;Magic Mountain=2;iSpeed=3;Divertical=3;Shaman=3;Sequoia Adventure=3;Mammut=4
+? Name a roller coaster in Spain
+Shambhala=1;Dragon Khan=1;Furius Baco=2;Stampida=2;Red Force=1;Tomahawk=3;Abismo=3;Stunt Fall=3;Superman La Atracción de Acero/Superman=3;Batman Gotham City Escape=3;El Diablo=3;Sesamo Aventura=4;Coaster Express=4
+? Name a roller coaster in France
+Goudurix=1;Oziris=2;Toutatis=2;Pegase Express=2;Tonnerre de Zeus=2;Space Mountain Mission 2=2;Big Thunder Mountain=2;Crush's Coaster=3;Indiana Jones et le Temple du Péril/Indiana Jones=3;Avengers Assemble Flight Force=3;Trace du Hourra=4;Discobelix=4
+? Name a roller coaster with "Mountain" in its name
+Space Mountain=1;Big Thunder Mountain Railroad/Big Thunder Mountain=1;Runaway Mountain=3;Thunder Mountain=3;Skull Mountain=3;Wonder Mountain's Guardian=3;Magic Mountain=3;Big Grizzly Mountain Runaway Mine Cars=4;Hyperspace Mountain=3;Star Wars Hyperspace Mountain=3;Space Mountain Mission 2=3
+? Name a roller coaster with "Thunder" in its name
+Big Thunder Mountain=1;Thunder Road=3;Thunder Run=3;Thunder Dolphin=3;Thunderbolt=2;Thunderbird=2;Thunderhawk=3;Thunderhead=3;Rolling Thunder=3;Thunder Mountain=3;Thunderation=4
+? Name a roller coaster with "Dragon" in its name
+Dragon Khan=1;Dragon Challenge=1;Dragon Fyre=2;Dueling Dragons=2;Steel Dragon 2000=1;Iron Dragon=2;Spinning Dragons=3;Dragon's Fury=3;Joris en de Draak=4;Dragon Coaster=3;Dragonflier=3;Colossus the Fire Dragon=4
+? Name a roller coaster with "Mine" in its name
+Runaway Mine Train=1;Mine Blower=2;Cedar Creek Mine Ride=2;Mystery Mine=2;Dahlonega Mine Train=3;Seven Dwarfs Mine Train=1;Mine Train=2;Mighty Canadian Minebuster/Minebuster=3;Mine Ride=3;Calico Mine Ride=4;Big Grizzly Mountain Runaway Mine Cars=4
+? Name a roller coaster with "Superman" in its name
+Superman Escape from Krypton/Superman: Escape from Krypton=1;Superman Ultimate Flight/Superman: Ultimate Flight=1;Superman Ride of Steel/Superman: Ride of Steel=1;Superman The Ride=2;Superman Krypton Coaster=3;Superman La Atracción de Acero=4;Superman Escape=3
+? Name a roller coaster with a number in its name
+X2=1;Fury 325=1;Intimidator 305=1;Steel Dragon 2000=2;Hades 360=3;Top Thrill 2=1;Space Mountain Mission 2=3;Baron 1898=2;Jet Star 2=5;Twister II=4;Th13teen=3;Thirteen=3;Hades 360 Mt. Olympus=3
+? Name a roller coaster with a color in its name
+Silver Bullet=2;Blue Streak=1;Blue Fire=1;Green Lantern=2;Black Mamba=2;Red Force=1;Gold Striker=3;Silver Star=2;Black Widow=3;Blue Tornado=3;Black Diamond=4;Black Hole=4;Gold Rusher=4;Blue Hawk=4
+? Name a roller coaster at Six Flags New England
+Superman The Ride/Superman Ride of Steel=1;Batman The Dark Knight/Dark Knight=1;Wicked Cyclone=1;Flashback=3;Cyclone=3;Gotham City Gauntlet Escape from Arkham Asylum/Gotham City Gauntlet=2;Pandemonium=4;Catapult=4;Mind Eraser=3;Bizarro=3
+? Name a roller coaster at Six Flags Fiesta Texas
+Iron Rattler=1;Superman Krypton Coaster=2;Batman The Ride/Batman=2;Poltergeist=2;Boomerang=3;Goliath=3;Wonder Woman Golden Lasso Coaster/Wonder Woman=2;Pandemonium=4;Rattler=3;Road Runner Express=4
+? Name a roller coaster at Six Flags St. Louis
+Batman The Ride/Batman=1;Mr. Freeze=1;The Boss/Boss=1;Screamin' Eagle/Screamin Eagle=1;Ninja=2;Tony Hawk's Big Spin/Big Spin=3;River King Mine Train=3;Evel Knievel=3;Mr. Freeze Reverse Blast=2
+? Name a roller coaster at Six Flags Discovery Kingdom
+Medusa=1;V2 Vertical Velocity/V2=1;Superman Ultimate Flight=2;Roar=2;Kong=2;Joker=3;Batman The Ride/Batman=2;Boomerang=3;Flash Vertical Velocity/The Flash Vertical Velocity=2
+? Name a roller coaster at Lagoon
+Cannibal=1;Colossus the Fire Dragon/Colossus=2;Roller Coaster=2;Wicked=2;Jet Star 2=3;Spider=4;Bombora=3;Puff the Little Fire Dragon=5
+? Name a roller coaster at Knoebels
+Phoenix=1;Twister=1;Flying Turns=2;Impulse=3;Whirlwind=3;Black Diamond=3;Galaxi=3
+? Name a roller coaster at Walibi Holland
+Goliath=1;Untamed=1;Lost Gravity=2;Xpress Platform 13=3;Robin Hood=3;Speed of Sound=4
+? Name a roller coaster at Parc Astérix
+Goudurix=1;Oziris=1;Toutatis=1;Pegase Express=2;Tonnerre de Zeus=2;Trace du Hourra=3;Discobelix=3
+? Name a roller coaster at Disneyland Paris
+Space Mountain Mission 2/Space Mountain=1;Big Thunder Mountain=1;Indiana Jones et le Temple du Péril/Indiana Jones=2;Crush's Coaster=3;Avengers Assemble Flight Force=2;Rock 'n' Roller Coaster Avec Aerosmith/Rock n Roller Coaster=2;Hyperspace Mountain=2;Star Wars Hyperspace Mountain=2
+? Name a roller coaster at Nagashima Spa Land
+Steel Dragon 2000=1;Hakugei=2;Arashi=3;Acrobat=3;Ultra Twister=3;Jet Coaster=4;Corkscrew=4
+
+? Name something you'd find at a county fair
+Ferris Wheel=1;Funnel Cake=1;Livestock=2;Pie Contest=2;Tractor Pull=2;Demolition Derby=2;Midway=1;Petting Zoo=2;Corn Dogs=1;Lemonade=2;4-H=3;Butter Sculpture=3;Pig Races=3;Cotton Candy=1;Carousel=2;Cattle Show=3;Quilt Display=4;Horse Show=3;Rodeo=3;Prize Pumpkins=4;Talent Show=3;Beauty Pageant=4;Rides=1;Games=1;Fireworks=3;Grandstand Concert=3;Sheep Shearing=5;Farm Equipment=4;Antique Tractors=4;Canning Contest=5;Pie Eating Contest=3;Tilt-A-Whirl=3
+? Name a famous pier
+Santa Monica Pier=1;Brighton Pier=1;Navy Pier=1;Blackpool North Pier=2;Pier 39=2;Steel Pier=2;Venice Pier=3;Southend Pier=2;Santa Cruz Wharf=3;Palace Pier=2;Scarborough Pier=4;Clevedon Pier=4;Hastings Pier=3;Santa Barbara Stearns Wharf=3;Redondo Beach Pier=4;Huntington Beach Pier=3;Ocean Beach Pier=4;Newport Pier=4;Balboa Pier=4;Manhattan Beach Pier=4;Cromer Pier=4;Llandudno Pier=4;Bournemouth Pier=3;Brighton West Pier=3;Weston Grand Pier=4;Atlantic City Steel Pier=2;Ocean City Pier=4;Pleasure Pier=3;Morey's Pier=3
+? Name a famous boardwalk
+Atlantic City Boardwalk=1;Venice Beach Boardwalk=1;Santa Cruz Beach Boardwalk=1;Coney Island Boardwalk=1;Ocean City Boardwalk=2;Myrtle Beach Boardwalk=2;Seaside Heights Boardwalk=3;Wildwood Boardwalk=2;Virginia Beach Boardwalk=3;Rehoboth Beach Boardwalk=3;Hampton Beach Boardwalk=4;Jenkinson's Boardwalk=4;Ocean City Maryland Boardwalk=2;Santa Cruz Boardwalk=1;Asbury Park Boardwalk=3;Point Pleasant Beach Boardwalk=4;Long Beach Boardwalk=4;Rockaway Boardwalk=4;Brighton Beach Boardwalk=3;Galveston Boardwalk=4;Daytona Beach Boardwalk=3;Old Orchard Beach Pier=5;Belmar Boardwalk=5;Ocean Grove Boardwalk=5;Kemah Boardwalk=4;Bethany Beach Boardwalk=5;Wildwoods Boardwalk=2;Cape May Boardwalk=5
+? Name a land at Magic Kingdom
+Main Street USA/Main Street=1;Adventureland=1;Frontierland=1;Liberty Square=2;Fantasyland=1;Tomorrowland=1;Storybook Circus=3;Mickey's Toontown Fair=4;Toontown=3;Critter Country=5;New Orleans Square=5;Galaxy's Edge=6
+? Name a land at Disneyland Park in California
+Main Street USA/Main Street=1;Adventureland=1;New Orleans Square=2;Critter Country=2;Frontierland=1;Fantasyland=1;Mickey's Toontown/Toontown=2;Tomorrowland=1;Star Wars Galaxy's Edge/Galaxy's Edge=2
+? Name something you can buy at a theme park gift shop
+Mouse Ears=1;T-Shirt=1;Magnet=1;Keychain=1;Pin=1;Plush=1;Mug=2;Hat=1;Postcard=2;Snow Globe=2;Pressed Penny=3;Sticker=2;Shot Glass=3;Photo=2;Balloon=2;Sunglasses=2;Souvenir Cup=2;Backpack=2;Lanyard=3;Poster=3;Toys=1;Candy=1;Fudge=3;Light-Up Toy=3;Hoodie=2;Cap=2;Autograph Book=4;Popcorn Bucket=3;Ornament=3;Bracelet=3;Water Bottle=2;Wand=3;Lightsaber=3;Phone Case=3;Collectible Pin=2;Rain Poncho=3;Sunscreen=3;Fidget Spinner=6
+? Name something people often lose on a roller coaster
+Phone=1;Hat=1;Glasses=1;Sunglasses=1;Keys=1;Wallet=1;Shoes=2;Hair Tie=3;Jewelry=2;Earring=3;Necklace=3;Camera=2;Wig=4;Lanyard=4;Ring=3;Money=2;Contact Lens=5;Coins=3;Baseball Cap=2;Watch=3;Flip Flops=3;Sandals=3;Earbuds=3;Water Bottle=3;Retainer=5;Dentures=5;Bracelet=3;ID=4
+? Name a type of carousel animal
+Horse=1;Lion=2;Tiger=2;Giraffe=2;Zebra=3;Unicorn=3;Dragon=4;Rabbit=3;Goat=3;Pig=3;Ostrich=4;Sea Monster=5;Frog=4;Cat=3;Dog=4;Camel=4;Deer=3;Stag=3;Rooster=4;Hippocampus=6;Elephant=3;Mule=5;Donkey=4;Bear=4;Chicken=4;Reindeer=4;Mermaid=5;Sea Dragon=5;Ostrich Jumper=6;Stander=3;Jumper=3;Prancer=3;Pegasus=4;Cheetah=5;Leopard=5;Kangaroo=5;Panther=5;Seahorse=4;Swan=4;Chariot=3
+? Name a fried food at a fair
+Fried Oreos=1;Fried Twinkie=2;Fried Butter=3;Fried Pickles=2;Fried Snickers=3;Fried Kool-Aid=5;Fried Cheese Curds=2;Fried Coke=4;Fried Cheesecake=3;Fried Candy Bars=3;Fried Ice Cream=2;Fried Avocado=5;Fried Green Beans=5;Fried Dough=2;Fried Mac and Cheese=3;Fried Chicken=1;Fried Oreo=1;Fried Mars Bar=4;Fried Pizza=4;Fried Cookie Dough=3;Fried Peanut Butter and Jelly=4;Fried Bacon=3;Fried Pickle Spears=3;Fried Shrimp=3;Fried Cheesecake on a Stick=4;Fried Bubblegum=6;Fried Alligator=4;Fried Frog Legs=5;Fried Spam=5;Fried Peaches=5;Fried Bananas=4;Fried Pies=3;Fried Pop-Tart=5;Fried Mozzarella=3;Fried Brownies=4;Fried Jalapeño Poppers=3;Fried Zucchini=4
+? Name a cotton candy flavor
+Pink Vanilla=1;Blue Raspberry=1;Strawberry=1;Grape=2;Cherry=2;Bubblegum=2;Watermelon=3;Orange=3;Lemon=3;Lime=3;Cotton Candy=1;Rainbow=2;Root Beer=4;Banana=4;Cola=4;Peach=4;Mango=4;Pineapple=4;Apple=3;Green Apple=3;Blueberry=3;Tutti Frutti=4;Sour Apple=4;Birthday Cake=4;Coconut=5;Cinnamon=5;Pumpkin Spice=5;Maple=5;Caramel=5
+? Name a flavor of snow cone or slushie
+Cherry=1;Blue Raspberry=1;Grape=1;Lemon-Lime=2;Orange=2;Watermelon=2;Tiger's Blood=3;Bubblegum=3;Strawberry=2;Piña Colada/Pina Colada=3;Root Beer=4;Cola=3;Mango=3;Rainbow=2;Green Apple=3;Lemon=2;Lime=3;Pineapple=3;Peach=4;Raspberry=2;Wedding Cake=4;Cotton Candy=3;Banana=4;Coconut=4;Mountain Dew=5;Dreamsicle=4;Sour Apple=4;Fruit Punch=3;Kiwi=4;Blue Hawaiian=4
+? Name a classic carnival prize
+Goldfish=1;Stuffed Animal=1;Teddy Bear=1;Giant Banana=4;Plush Pikachu=4;Minion Plush=4;Balloon Animal=3;Tiara=4;Hula Hoop=4;Inflatable Hammer=4;Beanie Baby=3;Poster=4;Plastic Toy=3;Water Gun=3;Trophy=3;Yo-Yo=3;Kewpie Doll=5;Glow Stick=3;Mini Basketball=4;Stuffed Dragon=4;Stuffed Unicorn=3;Stuffed Dog=3;Candy=3;Sunglasses=4;Inflatable Guitar=5;Rubber Duck=3;Pennant=4;Whistle=4;Slinky=4;Clip-On Koala=6
+? Name a type of ride photo pose
+Hands Up=1;Screaming=1;Peace Sign=2;Thumbs Up=2;Funny Face=2;Scared Face=2;Shocked Face=3;Duck Face=4;Selfie=4;Heart Hands=4;Fist Pump=4;Eyes Closed=4;Hair Blowing=4;Stuck-Out Tongue=3;Mouth Wide Open=3;Rock On=4;Dabbing=5;Pretending to Be Asleep=4;Arms Crossed=3;Pointing=4;Throwing Up Fake=5;Holding Sign=5;Smiling=2
+? Name a ride at a classic traveling carnival
+Ferris Wheel=1;Carousel=1;Tilt-A-Whirl=1;Scrambler=1;Zipper=2;Gravitron=2;Bumper Cars=1;Swing Ride=2;Pirate Ship=2;Round Up=2;Fun House=2;Teacups=2;Octopus=3;Paratrooper=3;Dragon Wagon=4;Super Slide=3;Sizzler=4;Himalaya=3;Kiddie Train=3;Merry-Go-Round=1;Mouse Coaster=4;Wild Mouse=3;Hurricane=4;Spider=4;Orbiter=4;Fireball=4;Ring of Fire=5;Rainbow=4;Sky Wheel=4;Pharaoh's Fury=5;Matterhorn=3;Himalayan=3;Trabant=4;Rock-O-Plane=4;Berry Go Round=5;Yo-Yo=4;Kamikaze=4;Gondola Wheel=5
+? Name a Universal Orlando attraction that is not a roller coaster
+Harry Potter and the Forbidden Journey/Forbidden Journey=1;Amazing Adventures of Spider-Man/Spider-Man=1;Transformers The Ride 3D/Transformers=1;Men in Black Alien Attack=2;Despicable Me Minion Mayhem/Minion Mayhem=1;Jurassic Park River Adventure=1;Dudley Do-Right's Ripsaw Falls/Ripsaw Falls=2;Popeye and Bluto's Bilge-Rat Barges/Bilge-Rat Barges=3;The Cat in the Hat=3;Seuss Trolley Train Ride=3;Kong Skull Island Reign of Kong/Skull Island Reign of Kong=2;Race Through New York Starring Jimmy Fallon=3;E.T. Adventure=2;Shrek 4-D=4;Fast & Furious Supercharged=3;Hogwarts Express=2;Skull Island=2;Fear Factor Live=5;Twister Ride It Out=4;Terminator 2 3-D=4;Disaster!=5;Kang & Kodos' Twirl 'n' Hurl=4;One Fish Two Fish Red Fish Blue Fish=4;Caro-Seuss-el=4;The Simpsons Ride=2
+? Name a country showcased at Epcot's World Showcase
+Mexico=1;Norway=1;China=1;Germany=1;Italy=1;United States/American Adventure=1;Japan=1;Morocco=1;France=1;United Kingdom=1;Canada=1;Brazil=5;Australia=5;Spain=5;Colombia=6
+? Name an attraction at Epcot
+Spaceship Earth=1;Test Track=1;Soarin' Around the World/Soarin'/Soarin=1;Frozen Ever After=1;Remy's Ratatouille Adventure=1;Guardians of the Galaxy Cosmic Rewind=1;Mission SPACE=2;The Seas with Nemo & Friends=2;Living with the Land=3;Journey into Imagination with Figment=3;Gran Fiesta Tour=3;Turtle Talk with Crush=3;Disney and Pixar Short Film Festival=4;Journey of Water=4;Reflections of China=4;Canada Far and Wide=5;Impressions de France=4;Beauty and the Beast Sing-Along=5;American Adventure=2;Maelstrom=3;Ellen's Energy Adventure=3;Horizons=4;World of Motion=4;Captain EO=4;Innoventions=4;Imagination Pavilion=3;The Land=3;Figment=3
+? Name a Harry Potter location at Universal parks
+Hogsmeade=1;Diagon Alley=1;Hogwarts Castle=1;Hogwarts Express=1;Three Broomsticks=1;Honeydukes=2;Ollivanders=1;Leaky Cauldron=2;Hog's Head=3;Zonko's Joke Shop=3;Gringotts Bank=2;Hogwarts Castle Forbidden Journey=1;Knockturn Alley=3;Dervish and Banges=4;Filch's Emporium=4;Flourish and Blotts=3;Weasleys' Wizard Wheezes=2;Madam Malkin's=4;Owl Post=3;Wiseacres Wizarding Equipment=4;Platform 9 3/4=2;King's Cross Station=3;Hog's Head Pub=3;Butterbeer Cart=3;Magical Menagerie=3;Quality Quidditch Supplies=3;Ollivander's Wand Shop=1;Hagrid's Hut=4;Fountain of Magical Brethren=6
+? Name a Hollywood Studios land or area
+Toy Story Land=1;Star Wars Galaxy's Edge/Galaxy's Edge=1;Sunset Boulevard=1;Hollywood Boulevard=1;Animation Courtyard=2;Echo Lake=2;Grand Avenue=3;Commissary Lane=4;Muppet Courtyard=3;Mickey and Minnie's Runaway Railway Area=5;Streets of America=3;Pixar Place=4;Pixar Animation Courtyard=4
+? Name a Marvel or DC character with a theme park ride
+Spider-Man=1;Hulk=1;Batman=1;Superman=1;Wonder Woman=2;The Flash=3;Iron Man=3;Thor=3;Captain America=3;Black Panther=5;Joker=2;Green Lantern=3;Harley Quinn=3;Aquaman=4;Doctor Strange=4;Guardians of the Galaxy=2;Avengers=2;Fantastic Four=3;X-Men=3;Wolverine=3;Catwoman=4;Riddler=4;Penguin=5;Cyborg=6;Starlord=3;Rocket Raccoon=3;Groot=3;Gamora=4;Hawkeye=5;Black Widow=4;Doctor Doom=4;Silver Surfer=5;Cyclops=5;Storm=5;Rogue=5;Gambit=5;Mr. Freeze=3;Bane=5;Lex Luthor=5
+
+? Name a planet or dwarf planet in our solar system
+Earth=1;Mars=1;Jupiter=1;Saturn=1;Venus=1;Mercury=1;Neptune=1;Uranus=1;Pluto=1;Ceres=3;Eris=3;Haumea=4;Makemake=4;Sedna=5;Gonggong=6;Quaoar=6;Orcus=6;Vesta=5
+? Name a physics concept that makes roller coasters work
+Gravity=1;Momentum=1;Inertia=1;Kinetic Energy=1;Potential Energy=1;Friction=2;Centripetal Force=2;G-Force=1;Acceleration=2;Velocity=3;Air Resistance=3;Newton's Laws=2;Conservation of Energy=2;Centrifugal Force=3;Work=5;Torque=5;Drag=4;Mass=4;Speed=2;Force=2;Weight=3;Energy=2;Weightlessness=3;Angular Momentum=5;Normal Force=5;Mechanical Energy=4
+? Name a material used to build roller coasters
+Steel=1;Wood=1;Concrete=2;Fiberglass=3;Aluminum=3;Rubber=3;Polyurethane=4;Iron=3;Plastic=3;Cable=4;Nylon=5;Bolts=3;Welds=4;Paint=4;Pine=4;Southern Yellow Pine=5;Tubular Steel=3;Rebar=5;Cement=4;Cast Iron=5;Titanium=6;Carbon Fiber=6;Foam=5;Padding=4;Vinyl=5;Leather=6
+? Name a job at a theme park
+Ride Operator=1;Lifeguard=1;Character Performer=1;Ticket Taker=2;Cashier=1;Custodian/Janitor=1;Maintenance Technician=2;Security Guard=2;Food Server=1;Cook=2;Cast Member=1;Show Performer=2;Photographer=2;Games Attendant=2;Mascot=2;Tour Guide=3;Ride Mechanic=3;Gift Shop Clerk=2;Parking Attendant=2;First Aid Nurse=3;EMT=4;Landscaper/Gardener=3;Costume Designer=4;Engineer=3;Park Manager=3;Stunt Performer=3;Entertainer=2;Bus Driver=4;Lifeguard Instructor=5;Crew Member=2;Sweeper=3;Host/Hostess=3;Greeter=3;Guest Relations=3;Imagineer=2;Skipper=3;Safety Inspector=4;Electrician=4;Painter=4;Horticulturist=5;Animal Trainer=3;Zookeeper=3;Dancer=3;Singer=3;Musician=3;Bartender=4;Barista=4;Housekeeper=4;Concierge=4;Fireworks Technician=5;Pyrotechnician=5;Lighting Technician=5;Sound Technician=5;Audio Engineer=5
+? Name a seasonal theme park event
+Halloween Haunt=1;Fright Fest=1;Halloween Horror Nights=1;Christmas=1;Winterfest=3;Holiday in the Park=3;Oogie Boogie Bash=2;Mickey's Not-So-Scary Halloween Party=2;Mickey's Very Merry Christmas Party=2;Scarefest=4;Howl-O-Scream=2;Knott's Scary Farm=2;Pumpkin Fest=4;Trick or Treat=3;Spooktacular=4;Fear Fest=4;Christmas Town=3;Summer Nights=5;Festival of Lights=4;Eggstravaganza=6;Easter Egg Hunt=5;Fourth of July Fireworks=3;Grad Nite=5;Food and Wine Festival=3;Flower and Garden Festival=3;Festival of the Arts=4;Festival of the Holidays=4;Jollywood Nights=5;Merriest Nites=5;Dollywood's Harvest Festival=5;Mardi Gras=4;Hallowscream=4;Haunt=1;Boo Fest=5;Spookley=6;Peanuts Halloween=6;Great Pumpkin Fest=6;Christmas in July=5
+? Name a US city known for theme parks
+Orlando=1;Anaheim=1;Sandusky=2;Pigeon Forge=2;Branson=2;Hershey=2;Williamsburg=3;San Antonio=2;Arlington=3;Valencia=4;Santa Clarita=4;Gurnee=4;Jackson Township=5;Kissimmee=2;Tampa=2;Wisconsin Dells=2;Santa Cruz=3;Los Angeles=2;Universal City=3;Lake Buena Vista=2;Bay Lake=3;Pittsburgh=4;Cincinnati=3;Mason=4;Charlotte=3;Doswell=5;Kansas City=4;Eureka=4;San Diego=3;Dallas=3;Fort Worth=4;Atlanta=3;Austell=5;Louisville=4;Minneapolis=4;Shakopee=5;Salt Lake City=4;Farmington=5;Denver=4;Allentown=4;Allentown Pennsylvania=4;Lancaster=4;Santa Monica=3;Buena Park=3;Vallejo=5
+? Name a ride at Nickelodeon Universe
+SpongeBob SquarePants Rock Bottom Plunge/Rock Bottom Plunge=1;Pepsi Orange Streak=1;Fairly Odd Coaster=2;Avatar Airbender=2;Jimmy Neutron's Atomic Flyer=3;Brain Surge=4;Timber Twister=4;Splat-O-Sphere=4;Backyardigans Swing Along=5;Paw Patrol Adventure Bay Pups=5
+? Name an element of a classic wooden coaster's design
+Out-and-Back=1;Figure-Eight=2;Twister=2;Terrain Coaster=3;Camelback Hill=2;Double Dip=3;Bunny Hill=3;Tunnel=2;Lift Hill=1;Banked Turn=2;Station=1;Brake Run=2;Turnaround=3;Helix=3;Trestle=4;Footers=5;Wood Supports=2;Track Stops=5;Ledger=6;Stringers=6;Lateral=4;Pretzel Turn=5;Drop=1;Hill=1;Airtime Hill=2;Ejector Airtime=3;Double Down=4;Double Up=4;Lap Bar=2;Steeple=5;Switchback=4;Flat Turn=5;Valley=4;Crest=4
+
+? Name a land at Universal Orlando
+Hogsmeade=1;Diagon Alley=1;Seuss Landing=1;Marvel Super Hero Island=1;Jurassic Park=1;Toon Lagoon=2;The Lost Continent=2;Skull Island=2;Springfield=2;Woody Woodpecker's KidZone/KidZone=3;Hollywood=3;New York=3;San Francisco=3;World Expo=3;Production Central=3;Minion Land=2;Wizarding World of Harry Potter=1;Super Nintendo World=2;Dark Universe=3;Celestial Park=3;Isle of Berk=3;Ministry of Magic=3;Wizarding World=1;Port of Entry=3
+? Name a land at Busch Gardens Tampa
+Morocco=1;Egypt=1;Nairobi=1;Serengeti Plain=2;Congo=2;Timbuktu=2;Bird Gardens=3;Stanleyville=3;Jungala=3;Pantopia=3;Crown Colony=3;Edge of Africa=4;Sesame Street Safari of Fun=4
+? Name a dark ride
+Haunted Mansion=1;Pirates of the Caribbean=1;Peter Pan's Flight=1;Snow White's Scary Adventures=2;Mr. Toad's Wild Ride=2;The Many Adventures of Winnie the Pooh/Winnie the Pooh=2;Alice in Wonderland=2;Spider-Man/Amazing Adventures of Spider-Man=2;Harry Potter and the Forbidden Journey/Forbidden Journey=2;Men in Black Alien Attack=2;Transformers The Ride=2;Toy Story Mania=2;Buzz Lightyear's Space Ranger Spin/Buzz Lightyear=2;Rise of the Resistance=2;Frozen Ever After=2;Under the Sea Journey of the Little Mermaid=3;Pinocchio's Daring Journey=3;Dinosaur=3;E.T. Adventure=3;Phantom Manor=4;Ghost Blasters=5;Escape from Gringotts=2;Kong Skull Island=3;Indiana Jones Adventure=3;Mystic Manor=4;Monsters Inc. Mike & Sulley to the Rescue=4
+? Name a drop tower ride
+Twilight Zone Tower of Terror/Tower of Terror=1;Giant Drop=2;Dr. Doom's Fearfall/Doctor Doom's Fearfall=2;Hurakan Condor=3;Demon Drop=3;Drop Zone Stunt Tower/Drop Zone=3;Detonator=3;Zumanjaro Drop of Doom/Zumanjaro=3;Supreme Scream=3;Power Tower=3;Superman Tower of Power=4;Space Shot=3;Free Fall=2;Acrophobia=4;Fear Fall=4;Falcon's Fury=3;Drop Tower=1;Drop of Doom=3
+? Name an amusement ride manufacturer
+Zamperla=1;Chance Rides=1;Eli Bridge Company/Eli Bridge=2;Larson International=3;Huss=3;KMG=3;Technical Park=4;Sartori Rides=4;Mondial=3;Fabbri=4;Intamin=1;Mack Rides=1;S&S Worldwide=2;Allan Herschell Company=3;Sellner Manufacturing=3;Soriani & Moser/Moser's Rides=4;Bertazzon=5;Zierer=3;Wisdom Rides=4;Gosetto=5;Dartron=6;Vekoma=1;Philadelphia Toboggan Company=3;Dentzel=4;Looff=4;Hrubetz=5;Bisch-Rocco=5;Pinfari=5;Lusse Brothers=5;Eyerly Aircraft=5;Miler=5;ARM=5;Funtime=5
+? Name an inverted roller coaster
+Batman The Ride/Batman=1;Nemesis=1;Raptor=1;Alpengeist=2;Banshee=2;Montu=2;Talon=3;Afterburn=3;Hydra the Revenge=3;Dueling Dragons=3;Patriot=3;Vampire=4;Black Mamba=4;Batman Gotham City Escape=4;Great Bear=3;Nemesis Inferno=3;Montu Busch=2
+? Name a flying roller coaster
+Superman Ultimate Flight/Superman: Ultimate Flight=1;Tatsu=1;Manta=2;Flying Dinosaur=2;Galactica/Air=2;F.L.Y.=3;X-Flight=3;Firehawk=3;Nighthawk=3;Borg Assimilator=4;Flight Deck=5
+? Name a dive roller coaster
+Oblivion=1;SheiKra=1;Valravn=2;Griffon=2;Yukon Striker=2;Krake=3;Emperor=3;Schwur des Kärnan/Schwur des Kaernan=3;Oblivion The Black Hole=2;Stunt Fall=4
+? Name a hypercoaster
+Magnum XL-200=1;Titan=1;Apollo's Chariot=2;Nitro=2;Hades=3;Shambhala=2;Skyrush=3;Diamondback=2;Mamba=3;Superman Ride of Steel=3;Intimidator=3;Behemoth=2;Goliath=2;Millennium Force=2;Raging Bull=3;Phantom's Revenge=4;Piraten=4;Ride of Steel=4;Orion=2
+? Name a giga coaster
+Millennium Force=1;Intimidator 305=1;Fury 325=1;Orion=2;Leviathan=2;Hyperion=3;Steel Dragon 2000=2
+? Name an indoor roller coaster
+Space Mountain=1;Rock 'n' Roller Coaster/Rock n Roller Coaster=1;Revenge of the Mummy=1;Flight of Fear=3;Fairly Odd Coaster=4;Guardians of the Galaxy Cosmic Rewind/Cosmic Rewind=2;Hyperspace Mountain=3;Space Mountain Mission 2=2;Pepsi Orange Streak=4;Escape from Gringotts=2;Hagrid's Magical Creatures Motorbike Adventure=2;Tron Lightcycle Run=3;Rock n Roller Coaster Starring Aerosmith=1
+
+? Name an attraction at Universal Studios Hollywood
+Studio Tour/Universal Studios Studio Tour=1;Revenge of the Mummy=2;Jurassic World The Ride=1;Transformers The Ride=2;Despicable Me Minion Mayhem/Minion Mayhem=2;The Simpsons Ride/Simpsons Ride=2;Fast & Furious Supercharged=3;Harry Potter and the Forbidden Journey/Forbidden Journey=2;Flight of the Hippogriff=3;The Secret Life of Pets Off the Leash/Secret Life of Pets=4;Donkey Kong Country Mine-Cart Madness/Mine-Cart Madness=2;Waterworld=3;Special Effects Stage=4;Animal Actors=3;Super Silly Fun Land=4;Super Nintendo World=1;Mario Kart Bowser's Challenge=2;Yoshi's Adventure=3;Wizarding World of Harry Potter=1;Hogsmeade=2;Shrek 4-D=5;Terminator 2 3-D=5;King Kong 360 3-D=4;House of Horrors=5
+
+? Name a roller coaster in Florida
+Hagrid's Magical Creatures Motorbike Adventure/Hagrid's=1;Velocicoaster=1;Incredible Hulk Coaster/Hulk=1;Revenge of the Mummy=1;Hollywood Rip Ride Rockit/Rip Ride Rockit=2;Space Mountain=1;Big Thunder Mountain Railroad=2;Seven Dwarfs Mine Train=1;Rock 'n' Roller Coaster=1;Expedition Everest=1;Slinky Dog Dash=2;Guardians of the Galaxy Cosmic Rewind/Cosmic Rewind=2;Montu=2;Kumba=2;SheiKra=2;Cheetah Hunt=2;Iron Gwazi=2;Cobra's Curse=3;Scorpion=3;Tigris=3;Mako=1;Kraken=1;Manta=2;Pipeline The Surf Coaster/Pipeline=3;Ice Breaker=3;Journey to Atlantis=3;Sand Serpent=4;Stardust Racers=2;Mine Blower=5;Barnstormer=3;Tron Lightcycle Run=2;Flight of the Hippogriff=3;Woody Woodpecker's Nuthouse Coaster=4;Dragon Challenge=3;Gwazi=3;Coastersaurus=5;Project X=5;Curse of the Werewolf=3;Hiccup's Wing Gliders=4
+? Name a roller coaster in California
+Goliath=1;Full Throttle=1;Twisted Colossus=1;Tatsu=1;X2=2;Viper=3;Riddler's Revenge=2;Space Mountain=1;Matterhorn Bobsleds=2;Big Thunder Mountain Railroad=2;Incredicoaster=2;Xcelerator=2;GhostRider=2;HangTime=2;Silver Bullet=3;Montezooma's Revenge=4;Revenge of the Mummy=2;Flight of the Hippogriff=3;Mine-Cart Madness=3;Medusa=3;V2 Vertical Velocity/V2=3;Roar=3;Joker=3;Superman Ultimate Flight=3;Gold Striker=3;Flight Deck=4;Patriot=4;Railblazer=3;Demon=4;Giant Dipper=2;Batman The Ride=2;Ninja=4;Revolution=3;Scream=2;Apocalypse=4;Gold Rusher=5;Canyon Blaster=5;Colossus=5;West Coast Racers=4;Ricochet=5;Jaguar=4;Pony Express=4;Sierra Sidewinder=5;Coast Rider=5;Gadget's Go Coaster=3;Goofy's Sky School=4;Mine Train=5
+? Name a roller coaster in Ohio
+Millennium Force=1;Steel Vengeance=1;Maverick=1;Top Thrill 2/Top Thrill Dragster=1;Magnum XL-200=2;Gatekeeper=2;Valravn=2;Banshee=1;The Beast/Beast=1;Orion=2;Diamondback=2;Mystic Timbers=2;Invertigo=3;Flight of Fear=3;The Racer/Racer=3;Adventure Express=3;Woodstock Express=4;Raptor=2;Blue Streak=3;Cedar Creek Mine Ride=4;Rougarou=3;Iron Dragon=4;Gemini=3;Wicked Twister=4;Mean Streak=3;Corkscrew=4;Wilderness Run=5;Backlot Stunt Coaster=4;Vortex=4;Son of Beast=3;Fairly Odd Coaster=5;Mantis=4;Wild Mouse=5
+? Name a roller coaster in Pennsylvania
+Candymonium=1;Skyrush=1;Fahrenheit=2;Storm Runner=2;Great Bear=2;Lightning Racer=2;Wildcat's Revenge=3;Steel Force=2;Talon=2;Hydra the Revenge=3;Possessed=3;Phoenix=3;Twister=3;Steel Curtain=1;Phantom's Revenge=2;Jack Rabbit=3;Thunderbolt=3;Racer=3;Sky Rocket=4;Exterminator=4;Comet=3;Sidewinder=4;Laff Trakk=4;Trailblazer=4;Flying Turns=4;Impulse=4;Black Diamond=4;Whirlwind=4;Stinger=4;Thunderhawk=4;Cedar Creek Cannonball=5;Wildcat=4;Great Bear Hersheypark=2;Volcano The Blast Coaster=5;Potato Patch Special=5;Jolly Rancher Remix=5;Waldameer Ravine Flyer II=4;Ravine Flyer II=4
+? Name a roller coaster in Texas
+Titan=1;Mr. Freeze=1;New Texas Giant/Texas Giant=1;Judge Roy Scream=3;Shock Wave=3;Batman The Ride/Batman=2;Iron Rattler=1;Superman Krypton Coaster=2;Poltergeist=3;Wonder Woman Golden Lasso Coaster/Wonder Woman=2;Boomerang=3;Pandemonium=4;Wave Breaker=3;Runaway Mountain=4;Aquaman Power Wave=4;Joker=4;Pandemonium Spinning=4;Mini Mine Train=5;Texas Cyclone=5;Mine Train=5;Road Runner Express=5;Rattler=3;Goliath=4
+? Name a roller coaster in New Jersey
+Kingda Ka=1;El Toro=1;Nitro=1;Batman The Ride=2;Superman Ultimate Flight=3;Medusa=3;Skull Mountain=4;Runaway Mine Train=4;Joker=3;Green Lantern=3;The Dark Knight Coaster/Dark Knight=2;Great American Scream Machine=3;Rolling Thunder=4;Jersey Devil Coaster/Jersey Devil=3;Boomerang=5;Chiller=4;Flashback=5;Bizarro=4;Runaway Train=6
+? Name a roller coaster in Asia
+Fujiyama=1;Eejanaika=2;Takabisha=2;Do-Dodonpa=2;Steel Dragon 2000=2;Formula Rossa=1;T Express=2;Space Mountain=2;Flying Dinosaur=3;Hakugei=4;Thunder Dolphin=4;Ultra Twister=4;Raging Spirits=3;Hollywood Dream=3;Battlestar Galactica=3;Revenge of the Mummy=3;Flying Aces=4;Turbo Track=5;Arashi=5;Shining Flower=5;Acrobat=5;Big Thunder Mountain=3;Lotte World French Revolution=5;French Revolution=5;Rolling X-Train=5
+? Name a roller coaster famous for airtime
+Skyrush=1;Nitro=1;Steel Vengeance=1;Outlaw Run=1;Wildcat's Revenge=3;Wicker Man=3;Mamba=3;Lightning Rod=2;Zadra=3;Iron Gwazi=2;Twisted Colossus=2;The Voyage/Voyage=1;Hades=3;Phoenix=3;Boulder Dash=3;Magnum XL-200=2;Intimidator 305=3;Goliath=3;Maverick=3;Millennium Force=2;Fury 325=3;Mean Streak=4;Shivering Timbers=4;Lightning Racer=4;Wodan=4;El Toro=1;Thunderhead=4;Texas Giant=3;Cyclone=4;Joris en de Draak=4;Balder=3;Colossos=4;Taiga=4;Untamed=3;Lost Gravity=4;Maverick Cedar Point=3
+? Name a kiddie or family roller coaster
+Woodstock Express=1;Barnstormer=1;Gadget's Go Coaster=1;Seven Dwarfs Mine Train=2;Ricochet=4;Wilderness Run=4;Jr. Gemini=4;Pony Express=4;Primeval Whirl=4;Fairly Odd Coaster=4;Flying Turns=5;Dragon Coaster=3;Crush's Coaster=4;Goofy's Sky School=4;Flight of the Hippogriff=3;Woody Woodpecker's Nuthouse Coaster=4;Wild Mouse=3;Mini Mine Train=4;Pandemonium=5;Dragonflier=4;Kiddie Coaster=3;Roller Skater=5;Little Dipper=4;Pteranodon Flyers=5
+? Name a roller coaster with "Fire" or "Flame" in its name
+Blue Fire=1;Firehawk=2;Fire In The Hole=3;FireChaser Express=2;Colossus the Fire Dragon=4;Dragon Fyre=3;Fire Dragon=4;Fire Ball=5;Inferno=3;Fire Chaser=2
+? Name a racing or dueling roller coaster
+Lightning Racer=1;The Racer/Racer=1;Racer 75=3;Gemini=2;Dueling Dragons=2;Dragon Challenge=2;Twisted Colossus=2;Stardust Racers=2;West Coast Racers=3;Grand National=4;Rolling Thunder=5;Dueling Dragons Fire=3;Dueling Dragons Ice=3
+? Name a roller coaster safety rule
+Keep Hands and Arms Inside=1;Remain Seated=1;Keep Feet Down=2;Secure Loose Items=1;Height Requirement=1;Don't Stand Up=2;Wait for the Ride to Stop=2;Lap Bar Must Be Locked=2;Hold On=2;Follow Instructions=2;Keep Seat Belt Fastened=2;No Photography=4;No Cell Phones=3;Remove Hats=3;Remove Glasses=3;No Flip Flops=4;Keep Head Back=3;Do Not Exit Until Instructed=3;Do Not Exit Until the Ride Stops=3;Listen to Ride Operator=2;No Loose Articles=1;Check Restraint=3;Keep Arms Down=2;No Standing=2;No Riding if Pregnant=3;No Riding With Heart Conditions=3;No Riding With Back Problems=3
+? Name something you'd see in a ride queue
+Switchbacks=1;Handrails=2;Signs=1;Height Stick/Height Check=2;Video Screens=2;Pre-Show=3;Fans=3;Misters=3;Ride Operators=2;Theming=2;Props=2;Lockers=3;Photo Display=4;Gates=2;Barriers=3;Water Fountain=4;Trash Cans=3;Strollers=4;Wait Time Sign=1;Loose Article Bins=4;Speakers=3;Music=2;Posters=3;Benches=4;Line Skippers=5;Fast Pass Entrance=2;Single Rider Line=3;Shade=3;Chain Link Fencing=5;Rope=3
+? Name a kiddie ride
+Carousel=1;Mini Train=1;Kiddie Coaster=2;Bumper Cars=1;Boats=1;Planes=2;Cars=2;Jeeps=3;Flying Elephants=2;Teacups=3;Swings=2;Helicopters=2;Balloon Ride=3;Merry-Go-Round=1;Tractors=4;Motorcycles=4;Rocket Ride=3;Mini Ferris Wheel=3;Frog Hopper=4;Bunny Hop=4;Kiddie Swing=3;Ladybug Ride=5;Pony Ride=3;Caterpillar=4;Dune Buggies=5
+? Name a roller coaster named after a DC Comics character or villain
+Batman The Ride/Batman=1;Superman Escape from Krypton/Superman: Escape from Krypton=1;Superman Ultimate Flight/Superman: Ultimate Flight=1;Wonder Woman Flight of Courage/Wonder Woman=2;The Flash Vertical Velocity/Flash Vertical Velocity=3;Joker=2;Green Lantern=2;Riddler's Revenge=3;Mr. Freeze=2;The Dark Knight Coaster/Dark Knight Coaster=2;Batman The Dark Knight=3;Gotham City Gauntlet=3;Aquaman Power Wave=4;Superman Ride of Steel=1;Batman Gotham City Escape=3;Superman Krypton Coaster=3;Harley Quinn Crazy Coaster=4;Catwoman's Whip=5;Lex Luthor Drop of Doom=4;Batman Arkham Asylum=4;Arkham Asylum Shock Therapy=4
+? Name a roller coaster at Walt Disney World
+Space Mountain=1;Big Thunder Mountain Railroad/Big Thunder Mountain=1;Seven Dwarfs Mine Train=1;Barnstormer=3;Rock 'n' Roller Coaster/Rock n Roller Coaster=1;Expedition Everest=1;Slinky Dog Dash=2;Guardians of the Galaxy Cosmic Rewind/Cosmic Rewind=2;Tron Lightcycle Run=2;Test Track=4;Primeval Whirl=5;Goofy's Barnstormer=3;Mickey & Minnie's Runaway Railway=5
+? Name a ride at Coney Island
+Cyclone=1;Wonder Wheel=1;Thunderbolt=3;Parachute Jump=2;Soarin' Eagle=4;B&B Carousell=3;Steeplechase=3;Zenobio=5;Tilt-A-Whirl=4;Slingshot=4;Scream Zone=4;Air Race=5;Electro Spin=5;Wild Mouse=4;Abyss=5;Circus Coaster=5;Brooklyn Flyer=5;Luna Park Wonder Wheel=1;Ferris Wheel=2;Carousel=2;Bumper Cars=2
+? Name a roller coaster in Missouri
+Outlaw Run=1;Wildfire=1;Time Traveler=2;Powderkeg=3;Thunderation=3;Mamba=2;Patriot=3;Prowler=3;Spinning Dragons=3;Timber Wolf=3;Batman The Ride/Batman=2;Mr. Freeze=2;The Boss/Boss=2;Screamin' Eagle/Screamin Eagle=2;Ninja=3;Tony Hawk's Big Spin=4;River King Mine Train=4;Boomerang=4;Zambezi Zinger=5;Orient Express=5;Fire In The Hole=4;Evel Knievel=4
+? Name a roller coaster in Tennessee
+Lightning Rod=1;Thunderhead=1;Wild Eagle=1;FireChaser Express=2;Mystery Mine=2;Tennessee Tornado=3;Dragonflier=4;Barnstormer=4;Big Bear Mountain=3;Blazing Fury=5;Whistle Punk Chaser=5;Wild Eagle Dollywood=1;Tennessee Tornado Dollywood=3
+? Name a roller coaster in Virginia
+Apollo's Chariot=1;Griffon=1;Alpengeist=1;Verbolten=2;Loch Ness Monster=2;Tempesto=3;Pantheon=2;InvadR=3;Big Bad Wolf=3;Intimidator 305=1;Dominator=2;Twisted Timbers=2;Flight of Fear=3;Grizzly=3;Racer 75=3;Anaconda=3;Volcano The Blast Coaster/Volcano=3;Hypersonic XLC=3;Avalanche=4;Rebel Yell=4;Backlot Stunt Coaster=4;Shockwave=4
+? Name a roller coaster in North or South Carolina
+Fury 325=1;Intimidator=1;Afterburn=2;Carolina Cyclone=3;Hurler=3;Nighthawk=3;Vortex=3;Copperhead Strike=2;Thunder Road=4;Carolina Goldrusher=4;Flying Cobra=4;Ricochet=5;Wilderness Run=5;Woodstock Express=5;Borg Assimilator=5;Swamp Fox=6
+? Name a roller coaster in Illinois
+Raging Bull=1;Goliath=1;Viper=2;American Eagle=2;Whizzer=3;Demon=3;Batman The Ride/Batman=2;X-Flight=3;Superman Ultimate Flight=3;Maxx Force=3;Little Dipper=5
+? Name a water ride at a theme park
+Log Flume=1;River Rapids=1;Shoot the Chutes=3;Water Coaster=3;Splash Mountain=1;Popeye & Bluto's Bilge-Rat Barges/Bilge-Rat Barges=3;Dudley Do-Right's Ripsaw Falls/Ripsaw Falls=3;Jurassic Park River Adventure=2;Journey to Atlantis=3;Kali River Rapids=3;Roaring Rapids=4;Grizzly River Run=3;Congo River Rapids=4;Infinity Falls=3;Timber Mountain Log Ride=4;Perilous Plunge=4;Bigfoot Rapids=5;Thunder River Rapids=5;Rapids Ride=2;Raft Ride=2;Flume Ride=2;Log Ride=1;Critter Country Splash=4;Tiana's Bayou Adventure=3;Splash Battle=4;Boat Ride=2
+? Name a most-visited theme park in the world
+Magic Kingdom=1;Disneyland=1;Tokyo Disneyland=1;Tokyo DisneySea=1;Universal Studios Japan=1;Epcot=2;Disney's Animal Kingdom=2;Hollywood Studios=2;Disneyland Paris=2;Shanghai Disneyland=2;Universal Studios Florida=2;Islands of Adventure=2;Chimelong Ocean Kingdom=3;Disney California Adventure=2;Everland=3;Lotte World=3;Europa-Park=3;Universal Studios Hollywood=3;Hong Kong Disneyland=3;Walt Disney Studios Park=3;Ocean Park Hong Kong=4;Universal Beijing Resort=3;Tivoli Gardens=4;Efteling=4;Phantasialand=4;Parc Asterix=4;Nagashima Spa Land=4;Fuji-Q Highland=4;Chimelong Paradise=4;Seaworld Orlando=3;Busch Gardens Tampa=3;Legoland Florida=4;Six Flags Magic Mountain=3;Knott's Berry Farm=4;Cedar Point=3
+? Name a roller coaster at Blackpool Pleasure Beach
+Icon=1;Pepsi Max Big One/Big One=1;Infusion=2;Avalanche=3;Revolution=3;Grand National=2;Big Dipper=3;Steeplechase=4;Wild Mouse=4
+? Name a roller coaster at Heide Park
+Colossos=1;Krake=2;Flug der Dämonen/Flug der Daemonen=2;Big Loop=3;Desert Race=2;Limit=4;Bobbahn=5;Grottenblitz=5;Indy-Blitz=5
+? Name a roller coaster with "Express" in its name
+Woodstock Express=1;Road Runner Express=1;Adventure Express=2;FireChaser Express=2;Pegase Express=2;Pony Express=2;Orient Express=3;Scorpion Express=4;Coaster Express=4;Alpenexpress Enzian=4
+? Name a roller coaster named after a mythological figure or creature
+Medusa=1;Hades=1;Titan=1;Apollo's Chariot=1;Tonnerre de Zeus=3;Hydra the Revenge=2;Pegasus=3;Phoenix=2;Pantheon=3;Valkyria=3;Balder=3;Wodan=3;Kraken=1;Thunderbird=3;Dragon Khan=2;Poseidon=4;Thor=4;Odin=5;Loke=6;Fenrir=5;Minotaur=5;Cerberus=6;Valhalla=4;Gorgon=6;Griffon=1;Sphinx=4;Anubis the Ride/Anubis=4;Oziris=3;Hercules=4;Atlantis=4;Banshee=1;Vampire=4;Kong=3;Dracula=5
+? Name a roller coaster named after weather or a storm
+Cyclone=1;Lightning Rod=1;Thunderbolt=1;Storm Runner=1;Storm Chaser=2;Tempesto=3;Whirlwind=3;Tornado=2;Typhoon=3;Hurricane=2;Blizzard=4;Tsunami=3;Wind Runner=5;Tennessee Tornado=3;Wicked Cyclone=3;Georgia Cyclone=3;Thunderhead=3;Thunderhawk=3;Texas Tornado=4;Lightning Racer=3;Monsoon=5;Maelstrom=4;Thunder Road=4;Storm Force=5
+? Name a roller coaster that starts with the letter B
+Banshee=1;Batman The Ride/Batman=1;Behemoth=1;Baron 1898=2;Black Mamba=2;Blue Fire=1;Boulder Dash=2;Boomerang=2;Big Dipper=3;The Beast/Beast=1;Big One/Pepsi Max Big One=2;Bizarro=3;Blue Streak=2;Bat=4;Big Thunder Mountain Railroad=1;Black Widow=4;Blue Tornado=3;Backlot Stunt Coaster=4;Balder=3;Big Bad Wolf=4;Bobbaan=4;Black Diamond=4;Bombora=5;Boss=3;Blue Hawk=4;Blazing Fury=5;Big Loop=4;Black Hole=5
+? Name a roller coaster that starts with the letter M
+Millennium Force=1;Magnum XL-200=1;Maverick=1;Mamba=2;Mantis=3;Mako=1;Manta=2;Medusa=2;Montu=2;Mr. Freeze=1;Mind Eraser=3;Mystic Timbers=2;Mystery Mine=3;Mine Blower=4;Mean Streak=3;Matterhorn Bobsleds=2;Mind Bender=3;Mighty Canadian Minebuster=4;Mayan=4;Mad Mouse=4;Magic Mountain=3;Mammut=5;Max & Moritz=5;Mumbo Jumbo=5;Mine Train=4
+? Name a roller coaster that starts with the letter S
+Steel Vengeance=1;Steel Force=2;Silver Star=1;Skyrush=1;SheiKra=1;Shambhala=1;Storm Runner=2;Superman Escape from Krypton/Superman=1;Space Mountain=1;Skull Mountain=3;Scream=2;Sidewinder=3;Stealth=2;Saw The Ride/Saw=3;Shivering Timbers=3;Slinky Dog Dash=2;Seven Dwarfs Mine Train=1;Steel Dragon 2000=2;Screamin Eagle/Screamin' Eagle=2;Shockwave=3;Silver Bullet=3;Stinger=4;Sky Rocket=4;Spinball Whizzer=4;Stampida=4;Steel Venom=4;Steel Curtain=2;Storm Chaser=3;Superman Ride of Steel=2;Sierra Sidewinder=5;Sandstorm=6
+? Name a roller coaster that starts with the letter T
+Top Thrill Dragster/Top Thrill 2=1;Titan=1;Tatsu=1;Taron=1;Talon=2;Twisted Colossus=1;Thunderbolt=2;Twister=2;Tennessee Tornado=3;Th13teen/Thirteen=2;Tonnerre de Zeus=3;Thunderhead=3;Thunder Road=4;Thunder Run=4;Thunder Dolphin=3;Thunderbird=3;The Beast=1;The Voyage=1;Tigris=3;Toutatis=3;Tomahawk=4;Tron Lightcycle Run=2;Twister II=4;Tempesto=3;Texas Giant=2;Time Traveler=3;Timber Wolf=3;Tornado=4
+? Name a roller coaster that starts with the letter G
+Goliath=1;Gatekeeper=1;Griffon=1;Gemini=2;Georgia Cyclone=3;Goudurix=3;Galactica=2;Great Bear=2;Green Lantern=2;GhostRider=2;Gwazi=3;Gold Striker=3;Great American Scream Machine=3;Gadget's Go Coaster=3;Giant Dipper=3;Gotham City Gauntlet=4;Grizzly=3;Gold Rusher=4;Goofy's Sky School=4;Gold Rush=5;Gold Rusher Wooden=5;Ghoster Coaster=5
+? Name a roller coaster that starts with the letter R
+Raptor=1;Rougarou=3;Revolution=2;Riddler's Revenge=2;Rita=3;Red Force=1;Rattler=3;Racer=2;Raging Bull=2;Rolling Thunder=3;Ravine Flyer II=4;Raven=3;Ricochet=4;Renegade=3;Roar=3;Rock 'n' Roller Coaster=1;Runaway Mine Train=3;Runaway Mountain=4;Revenge of the Mummy=1;Raik=4;Rip Ride Rockit=2;Railblazer=3;Rollercoaster=5;Rebel Yell=4;Road Runner Express=4;Rattlesnake=5;Rolling X-Train=5
+? Name a roller coaster that starts with the letter W
+Wild Eagle=1;Wicker Man=2;Wildcat=2;Wildfire=2;Wodan=3;Wonder Woman Flight of Courage/Wonder Woman=2;Whizzer=3;Wild Thing=2;Wicked Cyclone=3;Wicked Twister=3;Wildcat's Revenge=3;Wolverine Wildcat=4;Wild Mouse=3;Wild Beast=4;Wild One=4;Wilderness Run=5;West Coast Racers=4;Wonder Mountain's Guardian=3;Whirlwind=4;Wave Breaker=4;Winja's Fear=4;Winja's Force=4;Whistle Punk Chaser=5
+? Name a roller coaster that starts with the letter V
+Velocicoaster=1;Valravn=1;Verbolten=2;Viper=1;Vortex=2;The Voyage/Voyage=1;Valkyria=2;Vampire=3;Vertigo=3;Vekoma Boomerang=5;Volcano The Blast Coaster/Volcano=3;Vertical Velocity=3;V2 Vertical Velocity/V2=3;Voltron Nevera=3;Vogel Rok=4;Vortex Canada's Wonderland=3
+? Name a roller coaster that starts with the letter C
+Cyclone=1;Corkscrew=1;Cannibal=2;Candymonium=1;Colossos=2;Comet=2;Cheetah Hunt=2;Cobra's Curse=2;Colossus=2;Copperhead Strike=3;Coaster Express=4;Crush's Coaster=3;Cedar Creek Mine Ride=4;Carolina Cyclone=3;Colorado Adventure=4;Catapult=4;Canyon Blaster=5;Cosmic Rewind=2;Colossus the Fire Dragon=4;Coast Rider=5;Chiller=4;Cobra=3
+? Name a roller coaster that starts with the letter P
+Phoenix=1;Pantheon=1;Patriot=2;Pegasus=2;Python=1;Poltergeist=2;Phantom's Revenge=2;Prowler=3;Pandemonium=2;Predator=3;Pipeline The Surf Coaster/Pipeline=3;Powderkeg=4;Primeval Whirl=4;Pony Express=4;Pegase Express=3;Piraten=3;Possessed=3;Pepsi Max Big One=2;Pepsi Orange Streak=4;Pandemonium Six Flags=2
+? Name a roller coaster that starts with the letter D
+Diamondback=1;Dominator=2;Dragon Khan=1;Dueling Dragons=2;Dragon Challenge=1;Demon=2;Dahlonega Mine Train=4;Dragonflier=3;Do-Dodonpa=3;Dæmonen/Daemonen=2;Desert Race=3;Dragon Fyre=3;Dragon's Fury=4;Dark Knight Coaster=2;Disaster Transport=4
+? Name a roller coaster that starts with the letter H
+Hagrid's Magical Creatures Motorbike Adventure/Hagrid's=1;Hulk/Incredible Hulk Coaster=1;Hades=2;Hydra the Revenge/Hydra=2;Hakugei=4;Hyperion=2;Helix=1;Hypersonic XLC=3;HangTime=2;Hyperia=2;Hurler=3;Hades 360=3;Hollywood Dream=3;Hollywood Rip Ride Rockit=2

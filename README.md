@@ -107,3 +107,8 @@ The whole game also builds into one static page with an in-browser stand-in for 
 3. The workflow in `.github/workflows/pages.yml` runs the tests, builds `dist/index.html` and publishes it. Your game appears at `https://YOUR-USERNAME.github.io/REPO-NAME/` after the first run (see the **Actions** tab).
 
 Run it locally with `npm ci && npm run pages`, then open `dist/index.html`. The Pages version keeps progress in the browser, has no shared leaderboard or population stats, and has no AI check. Deploy the Cloudflare Worker (above) if you want those.
+
+
+### Answers that are not in the bank (GitHub Pages build)
+
+The static build has no AI and no server. When an answer is not in the question bank it does a free Wikipedia lookup (`scripts/wiki-judge.mjs`): the answer is accepted only if an article with a matching title exists and its intro mentions what the prompt asks about (for example "roller coaster" and "Japan"). Accepted answers score as Inversion tier at most, and results are cached in the browser. If Wikipedia finds nothing, it asks a free key-less hosted model (Pollinations) for a second opinion. Both need internet access and will not work inside sandboxed previews that block outside requests; when neither can connect, the rejection message says so.

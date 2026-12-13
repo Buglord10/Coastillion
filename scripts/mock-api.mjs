@@ -1,5 +1,6 @@
 // Browser-side stand-in for the Worker API so the full game runs as a single static page.
 import { DEMO, promptsForDay } from '../src/demo.mjs';
+import { wikiJudge, aiJudge } from './wiki-judge.mjs';
 import { TIERS, matchAnswer, etDate, resetAt, ROUND_MS, PREVIEW_MS } from '../public/rules.mjs';
 const KEY='cs:runs';let runs={};try{runs=JSON.parse(localStorage.getItem(KEY)||'{}')}catch{}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(runs))}catch{}};
@@ -9,6 +10,16 @@ const state=r=>({...dto(puzzle()),runId:r.id,mode:r.mode,round:r.next,roundStart
 const uid=()=>crypto.randomUUID?crypto.randomUUID():'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g,c=>(Math.random()*16|0).toString(16));
 const res=(b,ok=true,status=200)=>new Response(JSON.stringify(b),{status:ok?status:status,headers:{'Content-Type':'application/json'}});
 const err=(m,s=400)=>res({error:m},false,s);
+const jkey=(p,a)=>'cs:w:'+p+'|'+a.toLowerCase().replace(/[^a-z0-9]/g,'');
+// Unlisted answers: 1) Wikipedia lookup, 2) free hosted model. Returns {answer}, null (checked, no match) or {offline:true}.
+async function judgeOnline(prompt,raw){
+  try{const c=localStorage.getItem(jkey(prompt.text,raw));if(c!==null)return JSON.parse(c)}catch{}
+  let r=await wikiJudge(prompt.text,raw);
+  if(r&&r.offline)return r;
+  if(!r)r=await aiJudge(prompt.text,raw,prompt.answers.map(a=>a.answer));
+  try{localStorage.setItem(jkey(prompt.text,raw),JSON.stringify(r))}catch{}
+  return r;
+}
 async function handle(path,query,data){
   if(path==='today')return res(dto(puzzle()));
   if(path==='state'){const r=runs[query.get('run')];return r?res(state(r)):err('Ride not found on this browser.',404)}
@@ -27,8 +38,10 @@ async function handle(path,query,data){
     if(r.done||r.start===null||data.round!==r.next)return res({state:state(r),alreadyScored:true});
     const prompt=puzzle().prompts[r.next],raw=typeof data.answer==='string'?data.answer.trim().slice(0,256):'',late=Date.now()>r.start+ROUND_MS;
     const timely=!late||(data.timeout===true&&Date.now()<=r.start+ROUND_MS+1500);
-    const m=raw&&timely?matchAnswer(raw,prompt.answers):null;
-    if(!m&&raw&&!late&&!data.timeout)return res({rejected:true,message:`“${raw}”: not on this track. try another`});
+    let m=raw&&timely?matchAnswer(raw,prompt.answers):null;
+    let offline=false;
+    if(!m&&raw&&timely&&!data.timeout){const j=await judgeOnline(prompt,raw);if(j&&j.offline)offline=true;else if(j)m={answer:j.answer,tier:'rare',correction:false}}
+    if(!m&&raw&&!late&&!data.timeout)return res({rejected:true,message:offline?`“${raw}”: not in the list, and the online check could not connect`:`“${raw}”: not on this track. try another`});
     if(m?.correction&&data.confirm!==true&&!late&&!data.timeout&&data.previewCorrection!==false)return res({correction:m.answer,original:raw});
     const result={round:r.next,rawAnswer:raw||null,answer:m?.answer||null,tier:m?.tier||null,score:m?TIERS[m.tier].score:0,quip:null,promptText:prompt.text};
     r.results.push({round:result.round,rawAnswer:result.rawAnswer,answer:result.answer,tier:result.tier,score:result.score});
